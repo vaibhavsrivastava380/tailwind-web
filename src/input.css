@@ -1,0 +1,9 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto&display=swap");
+
+@import "tailwindcss";
+@theme{
+  --color-bg_black:#09090b;
+  --text-white:#e4e4e7;
+  --font-roboto: "Roboto", sans-serif; 
+  --color-bg_new_grey:#30343f;
+}

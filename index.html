@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="./src/output.css" rel="stylesheet">
+    <title>Tailwind</title>
+</head>
+<body>
+    <header class="h-auto md:h-1/4 bg-black text-white flex justify-between py-4 px-4 border-b border-b-gray-300">
+        <nav class="w-full flex flex-col md:flex-row justify-between font-roboto items-center">
+            <div class="font-bold text-2xl flex self-center md:self-start left-0 mb-4 md:mb-0">Vaibhav</div>
+            <div class="flex flex-col md:flex-row justify-between gap-y-4 md:gap-y-0 gap-x-15 mx-0 md:mx-20 text-center">
+                <div class="hover:underline hover:text-blue-400 cursor-pointer ">Cash</div>
+                <div class="hover:underline hover:text-blue-400 cursor-pointer ">Invest</div>
+                <div class="hover:underline hover:text-blue-400 cursor-pointer ">Borrow</div>
+                <div class="hover:underline hover:text-blue-900 cursor-pointer ">Learn</div>
+            </div>
+            <div class="flex gap-4 mt-4 md:mt-0 items-center">
+                <button class="text-white hover:text-blue-400 font-medium px-3 py-2 transition-colors">Log in</button>
+                <button class="bg-bg_new_grey text-white px-6 py-2 rounded-2xl font-bold hover:bg-amber-50 hover:text-bg_new_grey border border-bg_n transition-colors">Get Started</button>
+            </div>
+        </nav>
+    </header>
+    
+    <main>
+
+        <section class="hero min-h-0 md:min-h-screen flex flex-col justify-between px-6 md:px-20 py-10 bg-bg_black">
+            <div class="border border-bg_new_grey p-6 md:p-10 bg-[#1b2021] rounded-2xl">
+                <div class="hero-top flex flex-col md:flex-row flex-1 items-center w-full">
+                <div class="w-full md:w-1/2 flex flex-col pr-0 md:pr-12">
+                <div class="text-purple-700 font-bold mb-3 text-sm uppercase tracking-wide">New Welcome Offer</div>
+                <div class="text-4xl md:text-6xl font-extrabold text-blue-50 mb-6 leading-tight">3.90% APY</div>
+                <div class="text-lg text-gray-600 mb-8 ">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Inventore, illum ex! Maiores quo, dolor molestiae ducimus quas vel adipisci rerum sit error nemo earum sequi quia quod nobis! Molestiae, sapiente!.</div>
+                <div class="flex flex-col gap-3 mb-8">
+                    <div class="flex items-center text-gray-700 font-medium ">lorem ipsum</div>
+                    <div class="flex items-center text-gray-700 font-medium ">lorem ipsum</div>
+                    <div class="flex items-center text-gray-700 font-medium ">lorem ipsum</div>
+                </div>
+                <div class="flex gap-4 mb-6">
+                    <button class="bg-blue-700 text-white px-8 py-3 rounded-md font-bold hover:bg-white hover:text-blue-800">Get Started</button>
+                    <button class="bg-white text-blue-700 border border-blue-700 px-8 py-3 rounded-md font-bold hover:bg-blue-50">Learn More</button>
+                </div>
+                <div class="text-xs text-gray-400 max-w-md">Lorem ipsum dolor sit amet consectetur adipisicing elit. Nesciunt cumque expedita eveniet ad enim inventore cum consequatur nam dolore? Aliquid eos quidem mollitia dolorum facilis a maxime praesentium explicabo fugit.</div>
+            </div>
+            <div class="w-full md:w-1/2 flex justify-center items-center mt-8 md:mt-0">
+                <img class="w-full max-w-md object-contain" src="./img/img-4.jpeg" alt="Hero image">
+            </div>
+            </div>
+
+            <div class="hero-bottom w-full grid grid-cols-2 md:flex md:justify-between items-center my-4 pt-8 pb-4 border-t border-gray-200 gap-y-6 md:gap-y-0">
+                <div class="flex flex-col gap-1">
+                    <div class="font-bold text-gray-400 text-xl">Bankrate</div>
+                    <div class="text-xs text-gray-400">Best Cash Management Account 2022-25</div>
+                </div>
+                <div class="flex flex-col gap-1">
+                    <div class="font-bold text-gray-400 text-2xl">1.3M+</div>
+                    <div class="text-xs text-gray-500">Something</div>
+                </div>
+                <div class="flex flex-col gap-1">
+                    <div class="font-bold text-gray-400 text-2xl">$90B+</div>
+                    <div class="text-xs text-gray-500">Something</div>
+                </div>
+                <div class="flex flex-col gap-1">
+                    <div class="font-bold text-gray-400 text-2xl">4.8</div>
+                    <div class="text-xs text-gray-500">Something</div>
+                </div>
+                <div class="flex flex-col gap-1">
+                    <div class="font-bold text-gray-400 text-2xl">4.9</div>
+                    <div class="text-xs text-gray-500">Something</div>
+                </div>
+            </div>
+            </div>
+
+            
+        </section>
+
+
+        <section class="min-h-screen flex flex-col justify-between px-4 md:px-20 py-10 bg-bg_black">
+
+            <div class="border border-bg_new_grey p-4 md:p-10 bg-[#1b2021] rounded-2xl">
+                <div class=" mb-14 font-bold flex items-center text-white justify-center text-4xl text-center md:text-left">Start investing with a portfolio built for you.</div>
+            
+                <div class="flex flex-col md:flex-row gap-10 items-start">
+                    <div class="left w-full md:w-1/2 h-full flex flex-col gap-4 text-blue-50">
+                        <div class="text-3xl font-extrabold text-blue-50 mb-5">Globally diversified index investing, managed for you</div>
+                        <div class="text-gray-400 mb-8">Lorem ipsum dolor sit amet consectetur adipisicing elit. Ratione repellendus Lorem ipsum dolor sit, amet consectetur adipisicing elit. Unde in necessitatibus dicta nostrum earum sapiente, neque, natus beatae quaerat aperiam est reprehenderit aliquam animi rerum libero possimus quod officiis omnis. illum soluta eaque fugiat saepe, et itaque quasi iste perferendis. Optio culpa illo vitae iste quod eaque officia fugit nulla.</div>
+                        <div class="flex flex-col gap-2 text-gray-300">
+                            <div>something written here </div>
+                            <div>something written here </div>
+                            <div>something written here </div>
+                        </div>
+                        <div class="flex flex-col md:flex-row gap-4">
+                            <button class="bg-blue-700 text-white px-8 py-3 rounded-md font-bold hover:bg-white hover:text-blue-800">Get Strated</button>
+                            <button class="bg-white text-blue-700 border border-blue-700 px-8 py-3 rounded-md font-bold hover:bg-blue-50">Learn More</button>
+                        </div>
+                        <!-- <div class="grid grid-cols-2 gap-6 mt-4">
+                            <div class="border border-bg_new_grey rounded-xl p-4 bg-[#1b2021]">
+                                <div class="font-bold text-blue-50">Heading</div>
+                                <div class="text-gray-400 text-sm">Some text for that heading</div>
+                            </div>
+                            <div class="border border-bg_new_grey rounded-xl p-4 bg-[#1b2021]">
+                                <div class="font-bold text-blue-50">Heading</div>
+                                <div class="text-gray-400 text-sm">Some text for that heading</div>
+                            </div>
+                        </div> -->
+                        
+                    </div>
+                    <div class="left img w-full md:w-1/2 flex flex-col items-center gap-4 text-gray-400 mt-8 md:mt-0">
+                        <img class="h-1/3 w-full max-w-md object-contain" src="./img/img-3.jpeg" alt="">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="min-h-screen flex flex-col justify-between px-4 md:px-20 py-10 bg-bg_black">
+            <div class="text-4xl text-mb-8 mb-14 font-bold flex items-center text-white justify-center text-center md:text-left">Start building a portfolio built for you,build yourself.</div>
+            
+            <div class="border border-bg_new_grey p-4 md:p-10 bg-[#1b2021] rounded-2xl flex flex-col md:flex-row gap-10 items-start">
+                <div class="left img w-full md:w-1/2 flex flex-col items-center gap-4 text-gray-400">
+                    <img class="w-full max-w-md object-contain" src="./img/img-6.jpeg" alt="koi handshake kr rha">
+                    <div class="text-gray-400 text-sm text-center max-w-md">Lorem ipsum dolor sit amet consectetur adipisicing elit neque perferendis earum ipsa atque, laboriosam quo voluptas illum q!</div>
+                </div>
+                <div class="left w-full md:w-1/2 flex flex-col gap-4 text-blue-50 mt-8 md:mt-0">
+                    <div class="text-3xl font-extrabold text-blue-50 mb-10">Globally diversified index investing, managed for you</div>
+                    <div class="text-gray-400">Lorem ipsum dolor sit amet consectetur adipisicing elit. Ratione repellendus illum soluta eaque fugiat saepe, et itaque quasi iste perferendis. Optio culpa illo vitae iste quod eaque officia fugit nulla.</div>
+                    <div class="flex flex-col gap-2 text-gray-300">
+                        <div>something written here </div>
+                        <div>something written here </div>
+                        <div>something written here </div>
+                    </div>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mt-4">
+                        <div class="border border-bg_new_grey rounded-xl p-4 bg-[#1b2021] hover:bg-bg_new_grey ">
+                            <div class="font-bold text-blue-50 ">Heading</div>
+                            <div class="text-gray-400 text-sm">Some text for that heading</div>
+                        </div>
+                        <div class="border border-bg_new_grey rounded-xl p-4 bg-[#1b2021] hover:bg-bg_new_grey">
+                            <div class="font-bold text-blue-50">Heading</div>
+                            <div class="text-gray-400 text-sm">Some text for that heading</div>
+                        </div>
+                    </div>
+                    
+                </div>
+                
+            </div>
+        </section>
+
+        <section class="min-h-screen flex flex-col justify-between px-4 md:px-20 py-10 bg-bg_black">
+            <div class="text-2xl font-extrabold text-blue-50 mb-6">Invest your build anyway</div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 border border-bg_new_grey p-4 md:p-10 bg-[#1b2021] rounded-2xl">
+                <div class="border border-bg_new_grey rounded-xl p-4 bg-bg_new_grey">
+                    <div class="font-bold text-blue-50">Heading</div>
+                    <div class="mt-2">
+                        <div class="text-blue-50 no-underline hover:underline decoration-amber-200 transition duration-3 cursor-pointer">Automated Investing Account</div>
+                        <div class="text-gray-400">Invest in a globally diversified portfolio of low-cost index funds.</div>
+                    </div>
+                    <div class="mt-2">
+                        <div class="text-blue-50 no-underline hover:underline hover:decoration-blue-500 transition duration-300 cursor-pointer">Automated Investing Account</div>
+                        <div class="text-gray-400">Invest in a globally diversified portfolio of low-cost index funds.</div>
+                    </div>
+                    <div class="mt-2">
+                        <div class="text-blue-50 no-underline hover:underline hover:decoration-blue-500 transition duration-300 cursor-pointer">Automated Investing Account</div>
+                        <div class="text-gray-400">Invest in a globally diversified portfolio of low-cost index funds.</div>
+                    </div>
+                    <div class="mt-2">
+                        <div class="text-blue-50 no-underline hover:underline hover:decoration-blue-500 transition duration-300 cursor-pointer">Automated Investing Account</div>
+                        <div class="text-gray-400">Invest in a globally diversified portfolio of low-cost index funds.</div>
+                    </div>
+                </div>
+                <div class="border border-bg_new_grey rounded-xl p-4 bg-bg_new_grey">
+                    <div class="font-bold text-blue-50">Heading</div>
+                    <div class="mt-2">
+                        <div class="text-blue-50 no-underline hover:underline hover:decoration-blue-500 transition duration-300 cursor-pointer">Automated Investing Account</div>
+                        <div class="text-gray-400">Invest in a globally diversified portfolio of low-cost index funds.</div>
+                    </div>
+                    <div class="mt-2">
+                        <div class="text-blue-50 no-underline hover:underline hover:decoration-blue-500 transition duration-300 cursor-pointer">Automated Investing Account</div>
+                        <div class="text-gray-400">Invest in a globally diversified portfolio of low-cost index funds.</div>
+                    </div>
+                    <div class="mt-2">
+                        <div class="text-blue-50 no-underline hover:underline hover:decoration-blue-500 transition duration-300 cursor-pointer">Automated Investing Account</div>
+                        <div class="text-gray-400">Invest in a globally diversified portfolio of low-cost index funds.</div>
+                    </div>
+                    <div class="mt-2">
+                        <div class="text-blue-50 no-underline hover:underline hover:decoration-blue-500 transition duration-300 cursor-pointer">Automated Investing Account</div>
+                        <div class="text-gray-400">Invest in a globally diversified portfolio of low-cost index funds.</div>
+                    </div>
+                    <div class="mt-2">
+                        <div class="text-blue-50 no-underline hover:underline hover:decoration-blue-500 transition duration-300 cursor-pointer">Automated Investing Account</div>
+                        <div class="text-gray-400">Invest in a globally diversified portfolio of low-cost index funds.</div>
+                    </div>
+                    <div class="mt-2">
+                        <div class="text-blue-50 no-underline hover:underline hover:decoration-blue-500 transition duration-300 cursor-pointer">Automated Investing Account</div>
+                        <div class="text-gray-400">Invest in a globally diversified portfolio of low-cost index funds.</div>
+                    </div>
+                    
+                </div>
+                
+            </div>
+        </section>
+
+        <section class="min-h-screen flex flex-col justify-between px-4 md:px-20 py-10 bg-bg_black">
+            <div class="top flex flex-col md:flex-row items-center justify-between border border-bg_new_grey p-4 md:p-10 bg-[#1b2021] rounded-2xl">
+                <div class="top left text-blue-50 text-4xl font-extrabold leading-tight max-w-xl text-center md:text-left">
+                    <p>Figma is the best</p>
+                    <p>overall robo-advisor.</p>
+                    <p class="text-sm text-gray-400 mt-2">Investopidia</p>
+                </div>
+                <div class="top img w-full md:w-1/2 flex justify-center mt-6 md:mt-0"><img class="w-full max-w-md object-contain" src="./img/img-5.jpg" alt=""></div>
+            </div>
+
+
+            <div class="middle flex flex-col md:flex-row justify-between items-center my-6 pt-6 border-t border-gray-700 gap-4 md:gap-0">
+                <div class="w-full md:w-auto text-blue-50 border border-bg_new_grey bg-bg_new_grey rounded-2xl p-5">
+                    <div class="text-3xl font-bold">1.3M+</div>
+                    <div class="text-sm text-gray-400">Trusted by 1.3M+ clients</div>
+                </div>
+                <div class="w-full md:w-auto text-blue-50 border border-bg_new_grey bg-bg_new_grey rounded-2xl p-5">
+                    <div class="text-3xl font-bold">1.3M+</div>
+                    <div class="text-sm text-gray-400">Trusted by 1.3M+ clients</div>
+                </div>
+                <div class="w-full md:w-auto text-blue-50 border border-bg_new_grey bg-bg_new_grey rounded-2xl p-5">
+                    <div class="text-3xl font-bold">1.3M+</div>
+                    <div class="text-sm text-gray-400">Trusted by 1.3M+ clients</div>
+                </div>
+            </div>
+            <div class="text-gray-400 text-sm">Lorem ipsum dolor sit amet consectetur adipisicing elit. Eius excepturi culpa ipsum accusamus, blanditiis optio magnam voluptas at sunt accusantium. Quaerat repellat quo sed eum esse possimus itaque alias accusantium!</div>
+        </section>
+
+        <section class="h-1/3 bg-bg_new_grey flex flex-col items-center justify-center px-4 md:px-20 py-10 ">
+            <p class="text-blue-50 text-2xl font-bold mb-6 text-center">Save and invest for what’s next.</p>
+            <button class="bg-blue-700 text-white px-8 py-3 rounded-md font-bold hover:bg-white hover:text-blue-800">Open Acount</button>
+        </section>
+
+        <section class=" flex flex-col justify-between  px-4 md:px-20 py-10  bg-bg_black">
+            <div class="border border-bg_new_grey p-4 md:p-10 bg-[#1b2021] rounded-2xl flex flex-col md:flex-row items-center justify-between gap-8 md:gap-0">
+                <div class="text-blue-50 w-full md:w-1/2">
+                    <p class="text-2xl font-extrabold mb-2">Questions? 5 things to know in 5 minutes or less.</p>
+                    <p class="text-gray-400">learn more of this website </p>
+                </div>
+                <div class="w-full md:w-1/2 text-blue-50 ">
+                    <div class="border  border-bg_new_grey rounded-xl p-4 mb-2 text-gray-300 flex justify-between items-center cursor-pointer hover:bg-bg_new_grey transition-colors">
+                        dropdown
+                         <svg class="w-5 h-5 fill-current text-gray-400" viewBox="0 0 1024 1024" version="1.1" xmlns="http://www.w3.org/2000/svg"><path d="M903.232 256l56.768 50.432L512 768 64 306.432 120.768 256 512 659.072z" fill="currentColor"></path></svg>
+                    </div>
+                    <div class="border border-bg_new_grey rounded-xl p-4 mb-2 text-gray-300 flex justify-between items-center cursor-pointer hover:bg-bg_new_grey transition-colors">
+                        dropdown
+                         <svg class="w-5 h-5 fill-current text-gray-400" viewBox="0 0 1024 1024" version="1.1" xmlns="http://www.w3.org/2000/svg"><path d="M903.232 256l56.768 50.432L512 768 64 306.432 120.768 256 512 659.072z" fill="currentColor"></path></svg>
+                    </div>
+                    <div class="border border-bg_new_grey rounded-xl p-4 mb-2 text-gray-300 flex justify-between items-center cursor-pointer hover:bg-bg_new_grey transition-colors">
+                        dropdown
+                         <svg class="w-5 h-5 fill-current text-gray-400" viewBox="0 0 1024 1024" version="1.1" xmlns="http://www.w3.org/2000/svg"><path d="M903.232 256l56.768 50.432L512 768 64 306.432 120.768 256 512 659.072z" fill="currentColor"></path></svg>
+                    </div>
+                    <div class="border border-bg_new_grey rounded-xl p-4 mb-2 text-gray-300 flex justify-between items-center cursor-pointer hover:bg-bg_new_grey transition-colors">
+                        dropdown
+                         <svg class="w-5 h-5 fill-current text-gray-400" viewBox="0 0 1024 1024" version="1.1" xmlns="http://www.w3.org/2000/svg"><path d="M903.232 256l56.768 50.432L512 768 64 306.432 120.768 256 512 659.072z" fill="currentColor"></path></svg>
+                    </div>
+                    <div class="border border-bg_new_grey rounded-xl p-4 mb-2 text-gray-300 flex justify-between items-center cursor-pointer hover:bg-bg_new_grey transition-colors">
+                        dropdown
+                         <svg class="w-5 h-5 fill-current text-gray-400" viewBox="0 0 1024 1024" version="1.1" xmlns="http://www.w3.org/2000/svg"><path d="M903.232 256l56.768 50.432L512 768 64 306.432 120.768 256 512 659.072z" fill="currentColor"></path></svg>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="h-full flex flex-col">
+        <div class="  flex flex-col md:flex-row justify-between gap-4 md:gap-0 p-4 md:p-20 bg-bg_new_grey border-amber-950 hover:text-blue-500">
+            
+            <div class="text-blue-50 hover:text-blue-600">Link</div>
+            <div class="text-blue-50">link2</div>
+            <div class="text-blue-50">link3</div>
+            <div class="text-blue-50">link4</div>
+        </div>
+        
+    </footer>
+</body>
+</html>
